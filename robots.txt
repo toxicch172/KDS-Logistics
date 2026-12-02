@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /getstarted.html
+Disallow: /privacy.html
+
+Sitemap: https://www.kdslogistics.online/sitemap.xml
